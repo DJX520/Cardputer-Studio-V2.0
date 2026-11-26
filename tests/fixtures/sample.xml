@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Local Radio Test</title><item><title>Test episode 1</title><enclosure url="http://192.168.1.100:8000/sample.mp3" type="audio/mpeg" /></item><item><title>Test episode 2</title><enclosure url="http://192.168.1.100:8000/sample2.mp3" type="audio/mpeg" /></item></channel></rss>

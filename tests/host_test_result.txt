@@ -1,0 +1,21 @@
+PASS: cross-source dedupe, MRU capacity/removal/reset, RSS enclosure/CDATAs/entities, long URL rejection, FFT silence/sine, 15 palettes
+PASS: 56 hardware positions + invalid codes, symmetric navigation, all 4800 ring offsets, 13 scales x 9 swing values, deterministic 4-track generator, 100000 sequencer blocks
+In file included from ../synth_engine.h:7,
+                 from ../workstation_core.h:4,
+                 from workstation_core_test.cc:1:
+../innovations.h: In member function 'float innov::VelocityEstimator::sustain(uint32_t, uint32_t) const':
+../innovations.h:88:9: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   88 |         if (v < 0.35f) v = 0.35f; if (v > 1.f) v = 1.f;
+      |         ^~
+../innovations.h:88:35: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   88 |         if (v < 0.35f) v = 0.35f; if (v > 1.f) v = 1.f;
+      |                                   ^~
+../workstation_core.h: In function 'void ws::encode(const Session&, uint8_t*)':
+../workstation_core.h:40:5: warning: this 'for' clause does not guard... [-Wmisleading-indentation]
+   40 |     for(auto a:s.chain)*p++=a;for(auto a:s.repeats)*p++=a;for(auto a:s.wave)*p++=a;for(auto a:s.gain)*p++=a;for(auto a:s.fx)*p++=a;*p++=s.liveRoot;*p++=s.sampleDrum;*p++=s.loopMute;*p++=s.loopBank;writePatch(p,s.live);
+      |     ^~~
+../workstation_core.h:40:31: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'for'
+   40 |     for(auto a:s.chain)*p++=a;for(auto a:s.repeats)*p++=a;for(auto a:s.wave)*p++=a;for(auto a:s.gain)*p++=a;for(auto a:s.fx)*p++=a;*p++=s.liveRoot;*p++=s.sampleDrum;*p++=s.loopMute;*p++=s.loopBank;writePatch(p,s.live);
+      |                               ^~~
+PASS: Euclidean hit counts / rotations, 2007-byte session exact roundtrip and every byte corrupted, 100000 song advances, note-follow bounds
+PASS: host syntax-only (mock hardware API), looper.cpp workstation_io.cpp synth_app.cpp
